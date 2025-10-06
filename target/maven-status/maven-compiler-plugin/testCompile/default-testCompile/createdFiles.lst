@@ -1,0 +1,4 @@
+cl\kibernumacademy\basepage\pages\LoginPage.class
+cl\kibernumacademy\basepage\steps\LoginSteps.class
+cl\kibernumacademy\basepage\pages\BasePage.class
+cl\kibernumacademy\basepage\RunTest.class
